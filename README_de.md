@@ -58,8 +58,6 @@ flowchart TD
 
 Dieses Repository ist der öffentliche Ort für **Genotype-to-VCF Pro**, einen lokalen 23andMe-zu-VCF-Konverter für DTC-Genotyp-Exporte, Personal-Genomics-Forschungsworkflows und datenschutzfreundliche VCF-4.2-Konvertierung. Es ist kein klinischer Interpretationsdienst, kein Cloud-Upload-Portal und kein Medizinprodukt.
 
-Hilfreiche Suchphrasen sind **23andMe-Rohdaten zu VCF**, **DTC-DNA-Genotyp-Konverter**, **Offline-VCF-Writer für Personal Genomics**, **MyHeritage-Genotyp zu VCF** und **GRCh37-GRCh38-Build-Erkennung für Genotyp-Exporte**.
-
 ## Einordnung
 
 | Wenn Sie ... brauchen | Dieses Repo nutzen? | Hinweis |
