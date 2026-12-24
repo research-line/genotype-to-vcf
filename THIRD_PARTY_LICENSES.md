@@ -33,7 +33,7 @@ Die grafische Benutzeroberfläche basiert auf **PySide6** (Qt for Python). PySid
 | **INV-LOCAL-07** | Headless Automation Isolation | Vollwertige CLI-Pipeline für automatisierte, reproduzierbare Konvertierungen ohne GUI-Abhängigkeit. |
 | **INV-LOCAL-08** | LGPL-3.0 Dynamic Linking Isolation | PySide6 Qt-Bindungen sind strikt dynamisch gekapselt; 100% MIT-Lizenzreinheit des Anwendungscodes. |
 | **INV-LOCAL-09** | Version Freeze Discipline | Pfad-A- und Pfad-B-Läufe modifizieren gemäß T-20260920-167562623 niemals Versionsnummern. |
-| **INV-LOCAL-10** | Statutory Disclaimer & SLA | Haftungsprivilegierung gem. § 521 BGB; verbindliches Sicherheits-SLA (48h Acknowledgment / 5 Werktage Triage). |
+| **INV-LOCAL-10** | Statutory Disclaimer & SLA | Haftungsprivilegierung gem. § 521 BGB; angestrebtes Sicherheits-SLA (48h Acknowledgment / 5 Werktage Triage). |
 
 ---
 
